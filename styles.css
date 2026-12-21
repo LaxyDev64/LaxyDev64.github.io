@@ -5,6 +5,7 @@ body {
   margin: 3rem auto;
   padding: 0 1rem;
   line-height: 1.6;
+  background-color: cornflowerblue;
 }
 
 button {
@@ -12,7 +13,16 @@ button {
   cursor: pointer;
 }
 
+section {
+  margin-top: 3rem;
+}
+
+nav a {
+  margin: 0 0.75rem;
+}
+
 a img {
+  width: 150px;
   transition: transform 0.2s ease, opacity 0.2s ease;
 }
 
